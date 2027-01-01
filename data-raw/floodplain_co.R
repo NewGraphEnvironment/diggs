@@ -10,7 +10,7 @@
 # target a different watershed.
 #
 # Requires:
-#   - SSH tunnel: ssh -L 63333:<db_host>:5432 <ssh_host>
+#   - SSH tunnel: ssh -L <port>:<db_host>:5432 <ssh_host>
 #   - R packages: flooded, fresh, sf, terra
 #
 # Output (4 AOI variants + supporting layers):
